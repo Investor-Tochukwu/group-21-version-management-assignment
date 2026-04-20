@@ -1,0 +1,16 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.hero {
+    height: 20vh;
+    background-color: aqua;
+    text-align: center;
+    font-size: 0.7rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
